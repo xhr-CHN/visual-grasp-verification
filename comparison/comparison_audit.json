@@ -1,0 +1,34 @@
+{
+  "support_empty_g": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "support_holding_g_range": [
+    10,
+    55
+  ],
+  "support_midpoint_g": 7.0,
+  "griprbf_zero_crossing_dep_lambda2": 9.743,
+  "griprbf_zero_crossing_ref_lambda024": 8.096,
+  "cross_batch_g6_overlap": {
+    "b1_holding_soft2_count": 2,
+    "b2_empty_softB_count": 1,
+    "b2_b3_min_holding_g": 7
+  },
+  "batch3_margins": {
+    "max_empty_score": 0.097495,
+    "live_tau_rad": 0.110656,
+    "min_holding_score": 0.114148,
+    "inter_class_gap": 0.016653,
+    "lower_margin_empty_to_tau": 0.013161,
+    "upper_margin_tau_to_hold": 0.003492
+  }
+}

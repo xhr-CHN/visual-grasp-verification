@@ -1,0 +1,4 @@
+batch,task,attempt,object,g,W6,label,image,midpoint,raw
+1,14,1,soft_2,6,0.1489022031862312,Holding,trial_20261228_154556_att1.jpg,Empty,Holding
+1,14,2,soft_2,6,0.1312531189422003,Holding,trial_20261228_154556_att2.jpg,Empty,Holding
+2,69,1,soft_B,6,0.090041603281911,Empty,trial_20261228_224045_att1.jpg,Empty,Holding

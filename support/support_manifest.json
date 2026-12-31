@@ -1,0 +1,149 @@
+[
+  {
+    "image": "sup_20261228_144019.jpg",
+    "label": 1,
+    "gripper": 43,
+    "object_tag": "rigid_1",
+    "ts": "20261228_144019"
+  },
+  {
+    "image": "sup_20261228_144130.jpg",
+    "label": 1,
+    "gripper": 51,
+    "object_tag": "rigid_1",
+    "ts": "20261228_144130"
+  },
+  {
+    "image": "sup_20261228_144234.jpg",
+    "label": 1,
+    "gripper": 15,
+    "object_tag": "rigid_1",
+    "ts": "20261228_144234"
+  },
+  {
+    "image": "sup_20261228_144621.jpg",
+    "label": 1,
+    "gripper": 11,
+    "object_tag": "rigid_2",
+    "ts": "20261228_144621"
+  },
+  {
+    "image": "sup_20261228_144758.jpg",
+    "label": 1,
+    "gripper": 11,
+    "object_tag": "rigid_2",
+    "ts": "20261228_144758"
+  },
+  {
+    "image": "sup_20261228_144855.jpg",
+    "label": 1,
+    "gripper": 11,
+    "object_tag": "rigid_2",
+    "ts": "20261228_144855"
+  },
+  {
+    "image": "sup_20261228_145149.jpg",
+    "label": 1,
+    "gripper": 36,
+    "object_tag": "soft_1",
+    "ts": "20261228_145149"
+  },
+  {
+    "image": "sup_20261228_145242.jpg",
+    "label": 1,
+    "gripper": 21,
+    "object_tag": "soft_1",
+    "ts": "20261228_145242"
+  },
+  {
+    "image": "sup_20261228_145515.jpg",
+    "label": 1,
+    "gripper": 55,
+    "object_tag": "soft_1",
+    "ts": "20261228_145515"
+  },
+  {
+    "image": "sup_20261228_145621.jpg",
+    "label": 1,
+    "gripper": 10,
+    "object_tag": "soft_2",
+    "ts": "20261228_145621"
+  },
+  {
+    "image": "sup_20261228_145906.jpg",
+    "label": 1,
+    "gripper": 30,
+    "object_tag": "soft_2",
+    "ts": "20261228_145906"
+  },
+  {
+    "image": "sup_20261228_150046.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_clean",
+    "ts": "20261228_150046"
+  },
+  {
+    "image": "sup_20261228_150113.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_clean",
+    "ts": "20261228_150113"
+  },
+  {
+    "image": "sup_20261228_150336.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_nearmiss",
+    "ts": "20261228_150336"
+  },
+  {
+    "image": "sup_20261228_150416.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_nearmiss",
+    "ts": "20261228_150416"
+  },
+  {
+    "image": "sup_20261228_150455.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_nearmiss",
+    "ts": "20261228_150455"
+  },
+  {
+    "image": "sup_20261228_150534.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_nearmiss",
+    "ts": "20261228_150534"
+  },
+  {
+    "image": "sup_20261228_151028.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_clean",
+    "ts": "20261228_151028"
+  },
+  {
+    "image": "sup_20261228_151059.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_clean",
+    "ts": "20261228_151059"
+  },
+  {
+    "image": "sup_20261228_151201.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_clean",
+    "ts": "20261228_151201"
+  },
+  {
+    "image": "sup_20261228_151441.jpg",
+    "label": 0,
+    "gripper": 4,
+    "object_tag": "empty_nearmiss",
+    "ts": "20261228_151441"
+  }
+]

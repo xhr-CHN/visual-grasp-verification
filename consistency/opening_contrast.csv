@@ -1,0 +1,4 @@
+ds,gain_vs_G,save_vs_G,both_vs_G
+d30,0,45,0
+r30,45,45,45
+u,5,2,2

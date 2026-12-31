@@ -1,0 +1,22 @@
+method,family,eval_mode,n,correct,acc,macro_f1,fp,fn,jam_fp
+"Mid (g >= 7, B1 support)",Pure-Mech (Opening),ZeroTargetLabel_Transfer,16,12,75.0,73.33,4,0,4
+GripRBF (B1 support),Pure-Mech (Opening),ZeroTargetLabel_Transfer,16,11,68.75,67.61,4,1,4
+W6-Raw (tau=0),Vision (Uncalibrated),ZeroTargetLabel_Transfer,16,8,50.0,33.33,8,0,4
+W6-Shift (5 empty anchors),Vision (Mean-Shift),ZeroTargetLabel_Transfer,16,11,68.75,65.37,0,5,0
+W6-Rad (5 empty anchors),"Vision (Ours, Live Cal)",ZeroTargetLabel_Transfer,16,14,87.5,87.3,0,2,0
+ScalarOpening_1D [KRR],Pure-Mech (LOO),InSession_LOO,16,15,93.75,93.73,0,1,0
+ScalarOpening_1D [LR],Pure-Mech (LOO),InSession_LOO,16,11,68.75,67.61,4,1,0
+Voltage_Only_3D [KRR],Pure-Mech (LOO),InSession_LOO,16,7,43.75,43.53,5,4,1
+Voltage_Only_3D [LR],Pure-Mech (LOO),InSession_LOO,16,7,43.75,41.7,3,6,0
+Load_Only_2D [KRR],Pure-Mech (LOO),InSession_LOO,16,14,87.5,87.3,0,2,0
+Load_Only_2D [LR],Pure-Mech (LOO),InSession_LOO,16,11,68.75,67.61,4,1,4
+Opening+Voltage_4D [KRR],Pure-Mech (LOO),InSession_LOO,16,13,81.25,81.18,1,2,0
+Opening+Voltage_4D [LR],Pure-Mech (LOO),InSession_LOO,16,8,50.0,50.0,4,4,0
+GripperElec_5D [KRR],Pure-Mech (LOO),InSession_LOO,16,15,93.75,93.73,0,1,0
+GripperElec_5D [LR],Pure-Mech (LOO),InSession_LOO,16,15,93.75,93.73,0,1,0
+PickArmLoad_1D [KRR],Pure-Mech (LOO),InSession_LOO,16,6,37.5,36.51,4,6,0
+PickArmLoad_1D [LR],Pure-Mech (LOO),InSession_LOO,16,10,62.5,61.9,2,4,0
+FullPick7Servo_6D [KRR],Pure-Mech (LOO),InSession_LOO,16,15,93.75,93.73,0,1,0
+FullPick7Servo_6D [LR],Pure-Mech (LOO),InSession_LOO,16,14,87.5,87.3,0,2,0
+W6Rad_Margin + GripperElec_6D [KRR],Vision+Mech (LOO),InSession_LOO,16,16,100.0,100.0,0,0,0
+W6Rad_Margin + GripperElec_6D [LR],Vision+Mech (LOO),InSession_LOO,16,16,100.0,100.0,0,0,0

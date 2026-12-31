@@ -1,0 +1,8 @@
+Exploratory extension. Some contrasts were inspected in prior review. No claim of prospective registration.
+Use the original 30 banks of 16 support labels on each dataset, the original 30 query episodes, frozen visual Gram blocks and state coordinates. Standardize per fit. Preserve the single-class fallback.
+V = visual kernel. At common bandwidth h in {0.5,1,2}, compare P (product), A2,A5,A8 (additive opening weight .2/.5/.8) and N (squared coordinate distance divided by three). Evaluate fixed mixtures with visual share .2/.5/.8, plus endpoints. Never select with query performance.
+Recall targets 0, .5, .7, .9 on 5:1 costs for scalar thresholds and support episode-out kernel scores. Count unassessable all-empty supports. Preserve all banks in held-out evaluation. Record held recall, false approvals, cost, rates of achieved target and no releases.
+One Holm family, two-sided conditional episode swaps (49,999 Monte Carlo draws) for F1 and cost:
+each platform VP minus G, P, A8, N, Pnet, V, VX, VG; VA8 minus A8; VP-5 minus P-5 and V-5; V-5 minus G-5. Each RoboMIND wrist VP minus P, V, A8. 84 tests.
+Use paired crossed 10,000 resamples to describe uncertainty for additional controls and left-minus-right interactions. No independent confirmatory claim for any test.
+Numerical refinement after initial sweep: evaluate all cost tests exactly by integer sign convolution to remove Monte Carlo uncertainty near the threshold. F1 retains Monte Carlo swaps. Same 84 hypotheses and same Holm family.

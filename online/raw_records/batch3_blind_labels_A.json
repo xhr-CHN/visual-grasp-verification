@@ -1,0 +1,32 @@
+{
+  "rater": "A",
+  "exported_at": "2026-12-29T12:16:59.727Z",
+  "n_total": 24,
+  "n_labeled": 24,
+  "labels": {
+    "B3_BLIND_01": "Holding",
+    "B3_BLIND_02": "Holding",
+    "B3_BLIND_03": "Empty",
+    "B3_BLIND_04": "Holding",
+    "B3_BLIND_05": "Holding",
+    "B3_BLIND_06": "Holding",
+    "B3_BLIND_07": "Holding",
+    "B3_BLIND_08": "Empty",
+    "B3_BLIND_09": "Holding",
+    "B3_BLIND_10": "Holding",
+    "B3_BLIND_11": "Holding",
+    "B3_BLIND_12": "Empty",
+    "B3_BLIND_13": "Holding",
+    "B3_BLIND_14": "Holding",
+    "B3_BLIND_15": "Holding",
+    "B3_BLIND_16": "Empty",
+    "B3_BLIND_17": "Empty",
+    "B3_BLIND_18": "Holding",
+    "B3_BLIND_19": "Empty",
+    "B3_BLIND_20": "Holding",
+    "B3_BLIND_21": "Holding",
+    "B3_BLIND_22": "Empty",
+    "B3_BLIND_23": "Holding",
+    "B3_BLIND_24": "Empty"
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "cal": {
+    "s_bar": 0.06880406341050782,
+    "r_bar": 0.4606907314210787,
+    "c_rad": 0.6333996313636746,
+    "tau_rad": 0.17706593700256737,
+    "tau_shift": 0.2397259715255752
+  },
+  "prop_law_synced": {
+    "n": 11,
+    "slope": 0.79613,
+    "intercept": -1054.699,
+    "r2": 0.999841
+  },
+  "head_to_head": [
+    {
+      "method": "Mid (g >= 7, B1 support)",
+      "family": "Pure-Mech (Opening)",
+      "eval_mode": "ZeroTargetLabel_Transfer",
+      "n": 16,
+      "correct": 12,
+      "acc": 75.0,
+      "macro_f1": 73.33,
+      "fp": 4,
+      "fn": 0,
+      "jam_fp": 4
+    },
+    {
+      "method": "GripRBF (B1 support)",
+      "family": "Pure-Mech (Opening)",
+      "eval_mode": "ZeroTargetLabel_Transfer",
+      "n": 16,
+      "correct": 11,
+      "acc": 68.75,
+      "macro_f1": 67.61,
+      "fp": 4,
+      "fn": 1,
+      "jam_fp": 4
+    },
+    {
+      "method": "W6-Raw (tau=0)",
+      "family": "Vision (Uncalibrated)",
+      "eval_mode": "ZeroTargetLabel_Transfer",
+      "n": 16,
+      "correct": 8,
+      "acc": 50.0,
+      "macro_f1": 33.33,
+      "fp": 8,
+      "fn": 0,
+      "jam_fp": 4
+    },
+    {
+      "method": "W6-Shift (5 empty anchors)",
+      "family": "Vision (Mean-Shift)",
+      "eval_mode": "ZeroTargetLabel_Transfer",
+      "n": 16,
+      "correct": 11,
+      "acc": 68.75,
+      "macro_f1": 65.37,
+      "fp": 0,
+      "fn": 5,
+      "jam_fp": 0
+    },
+    {
+      "method": "W6-Rad (5 empty anchors)",
+      "family": "Vision (Ours, Live Cal)",
+      "eval_mode": "ZeroTargetLabel_Transfer",
+      "n": 16,
+      "correct": 14,
+      "acc": 87.5,
+      "macro_f1": 87.3,
+      "fp": 0,
+      "fn": 2,
+      "jam_fp": 0
+    },
+    {
+      "method": "ScalarOpening_1D [KRR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 15,
+      "acc": 93.75,
+      "macro_f1": 93.73,
+      "fp": 0,
+      "fn": 1,
+      "jam_fp": 0
+    },
+    {
+      "method": "ScalarOpening_1D [LR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 11,
+      "acc": 68.75,
+      "macro_f1": 67.61,
+      "fp": 4,
+      "fn": 1,
+      "jam_fp": 0
+    },
+    {
+      "method": "Voltage_Only_3D [KRR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 7,
+      "acc": 43.75,
+      "macro_f1": 43.53,
+      "fp": 5,
+      "fn": 4,
+      "jam_fp": 1
+    },
+    {
+      "method": "Voltage_Only_3D [LR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 7,
+      "acc": 43.75,
+      "macro_f1": 41.7,
+      "fp": 3,
+      "fn": 6,
+      "jam_fp": 0
+    },
+    {
+      "method": "Load_Only_2D [KRR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 14,
+      "acc": 87.5,
+      "macro_f1": 87.3,
+      "fp": 0,
+      "fn": 2,
+      "jam_fp": 0
+    },
+    {
+      "method": "Load_Only_2D [LR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 11,
+      "acc": 68.75,
+      "macro_f1": 67.61,
+      "fp": 4,
+      "fn": 1,
+      "jam_fp": 4
+    },
+    {
+      "method": "Opening+Voltage_4D [KRR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 13,
+      "acc": 81.25,
+      "macro_f1": 81.18,
+      "fp": 1,
+      "fn": 2,
+      "jam_fp": 0
+    },
+    {
+      "method": "Opening+Voltage_4D [LR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 8,
+      "acc": 50.0,
+      "macro_f1": 50.0,
+      "fp": 4,
+      "fn": 4,
+      "jam_fp": 0
+    },
+    {
+      "method": "GripperElec_5D [KRR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 15,
+      "acc": 93.75,
+      "macro_f1": 93.73,
+      "fp": 0,
+      "fn": 1,
+      "jam_fp": 0
+    },
+    {
+      "method": "GripperElec_5D [LR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 15,
+      "acc": 93.75,
+      "macro_f1": 93.73,
+      "fp": 0,
+      "fn": 1,
+      "jam_fp": 0
+    },
+    {
+      "method": "PickArmLoad_1D [KRR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 6,
+      "acc": 37.5,
+      "macro_f1": 36.51,
+      "fp": 4,
+      "fn": 6,
+      "jam_fp": 0
+    },
+    {
+      "method": "PickArmLoad_1D [LR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 10,
+      "acc": 62.5,
+      "macro_f1": 61.9,
+      "fp": 2,
+      "fn": 4,
+      "jam_fp": 0
+    },
+    {
+      "method": "FullPick7Servo_6D [KRR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 15,
+      "acc": 93.75,
+      "macro_f1": 93.73,
+      "fp": 0,
+      "fn": 1,
+      "jam_fp": 0
+    },
+    {
+      "method": "FullPick7Servo_6D [LR]",
+      "family": "Pure-Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 14,
+      "acc": 87.5,
+      "macro_f1": 87.3,
+      "fp": 0,
+      "fn": 2,
+      "jam_fp": 0
+    },
+    {
+      "method": "W6Rad_Margin + GripperElec_6D [KRR]",
+      "family": "Vision+Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 16,
+      "acc": 100.0,
+      "macro_f1": 100.0,
+      "fp": 0,
+      "fn": 0,
+      "jam_fp": 0
+    },
+    {
+      "method": "W6Rad_Margin + GripperElec_6D [LR]",
+      "family": "Vision+Mech (LOO)",
+      "eval_mode": "InSession_LOO",
+      "n": 16,
+      "correct": 16,
+      "acc": 100.0,
+      "macro_f1": 100.0,
+      "fp": 0,
+      "fn": 0,
+      "jam_fp": 0
+    }
+  ],
+  "granular_stationary24": [
+    {
+      "regime": "Stationary24_incl_Jam",
+      "feature_set": "ScalarOpening_1D",
+      "krr_f1": 65.71,
+      "krr_acc": 66.67,
+      "lr_f1": 41.67,
+      "lr_acc": 41.67,
+      "krr_fp": 0,
+      "krr_fn": 8
+    },
+    {
+      "regime": "Stationary9_MatchedWidth_Jam_vs_Soft",
+      "feature_set": "ScalarOpening_1D",
+      "krr_f1": 35.71,
+      "krr_acc": 55.56,
+      "lr_f1": 35.71,
+      "lr_acc": 55.56,
+      "krr_fp": 0,
+      "krr_fn": 4
+    },
+    {
+      "regime": "Stationary24_incl_Jam",
+      "feature_set": "Voltage_Only_3D",
+      "krr_f1": 87.3,
+      "krr_acc": 87.5,
+      "lr_f1": 70.37,
+      "lr_acc": 70.83,
+      "krr_fp": 1,
+      "krr_fn": 2
+    },
+    {
+      "regime": "Stationary9_MatchedWidth_Jam_vs_Soft",
+      "feature_set": "Voltage_Only_3D",
+      "krr_f1": 55.0,
+      "krr_acc": 55.56,
+      "lr_f1": 77.5,
+      "lr_acc": 77.78,
+      "krr_fp": 2,
+      "krr_fn": 2
+    },
+    {
+      "regime": "Stationary24_incl_Jam",
+      "feature_set": "Load_Only_2D",
+      "krr_f1": 79.13,
+      "krr_acc": 79.17,
+      "lr_f1": 57.14,
+      "lr_acc": 58.33,
+      "krr_fp": 0,
+      "krr_fn": 5
+    },
+    {
+      "regime": "Stationary9_MatchedWidth_Jam_vs_Soft",
+      "feature_set": "Load_Only_2D",
+      "krr_f1": 77.5,
+      "krr_acc": 77.78,
+      "lr_f1": 77.5,
+      "lr_acc": 77.78,
+      "krr_fp": 2,
+      "krr_fn": 0
+    },
+    {
+      "regime": "Stationary24_incl_Jam",
+      "feature_set": "Opening+Voltage_4D",
+      "krr_f1": 87.3,
+      "krr_acc": 87.5,
+      "lr_f1": 78.84,
+      "lr_acc": 79.17,
+      "krr_fp": 1,
+      "krr_fn": 2
+    },
+    {
+      "regime": "Stationary9_MatchedWidth_Jam_vs_Soft",
+      "feature_set": "Opening+Voltage_4D",
+      "krr_f1": 64.94,
+      "krr_acc": 66.67,
+      "lr_f1": 77.5,
+      "lr_acc": 77.78,
+      "krr_fp": 1,
+      "krr_fn": 2
+    },
+    {
+      "regime": "Stationary24_incl_Jam",
+      "feature_set": "GripperElec_5D",
+      "krr_f1": 82.86,
+      "krr_acc": 83.33,
+      "lr_f1": 74.83,
+      "lr_acc": 75.0,
+      "krr_fp": 2,
+      "krr_fn": 2
+    },
+    {
+      "regime": "Stationary9_MatchedWidth_Jam_vs_Soft",
+      "feature_set": "GripperElec_5D",
+      "krr_f1": 88.89,
+      "krr_acc": 88.89,
+      "lr_f1": 88.89,
+      "lr_acc": 88.89,
+      "krr_fp": 1,
+      "krr_fn": 0
+    },
+    {
+      "regime": "Stationary24_incl_Jam",
+      "feature_set": "ArmJointDelta_8D",
+      "krr_f1": 45.74,
+      "krr_acc": 45.83,
+      "lr_f1": 65.71,
+      "lr_acc": 66.67,
+      "krr_fp": 5,
+      "krr_fn": 8
+    },
+    {
+      "regime": "Stationary9_MatchedWidth_Jam_vs_Soft",
+      "feature_set": "ArmJointDelta_8D",
+      "krr_f1": 0.0,
+      "krr_acc": 0.0,
+      "lr_f1": 18.18,
+      "lr_acc": 22.22,
+      "krr_fp": 5,
+      "krr_fn": 4
+    },
+    {
+      "regime": "Stationary24_incl_Jam",
+      "feature_set": "FullArm+GripElec_13D",
+      "krr_f1": 53.44,
+      "krr_acc": 54.17,
+      "lr_f1": 49.65,
+      "lr_acc": 50.0,
+      "krr_fp": 5,
+      "krr_fn": 6
+    },
+    {
+      "regime": "Stationary9_MatchedWidth_Jam_vs_Soft",
+      "feature_set": "FullArm+GripElec_13D",
+      "krr_f1": 32.5,
+      "krr_acc": 33.33,
+      "lr_f1": 41.56,
+      "lr_acc": 44.44,
+      "krr_fp": 3,
+      "krr_fn": 3
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+regime,feature_set,krr_f1,krr_acc,lr_f1,lr_acc,krr_fp,krr_fn
+Stationary24_incl_Jam,ScalarOpening_1D,65.71,66.67,41.67,41.67,0,8
+Stationary9_MatchedWidth_Jam_vs_Soft,ScalarOpening_1D,35.71,55.56,35.71,55.56,0,4
+Stationary24_incl_Jam,Voltage_Only_3D,87.3,87.5,70.37,70.83,1,2
+Stationary9_MatchedWidth_Jam_vs_Soft,Voltage_Only_3D,55.0,55.56,77.5,77.78,2,2
+Stationary24_incl_Jam,Load_Only_2D,79.13,79.17,57.14,58.33,0,5
+Stationary9_MatchedWidth_Jam_vs_Soft,Load_Only_2D,77.5,77.78,77.5,77.78,2,0
+Stationary24_incl_Jam,Opening+Voltage_4D,87.3,87.5,78.84,79.17,1,2
+Stationary9_MatchedWidth_Jam_vs_Soft,Opening+Voltage_4D,64.94,66.67,77.5,77.78,1,2
+Stationary24_incl_Jam,GripperElec_5D,82.86,83.33,74.83,75.0,2,2
+Stationary9_MatchedWidth_Jam_vs_Soft,GripperElec_5D,88.89,88.89,88.89,88.89,1,0
+Stationary24_incl_Jam,ArmJointDelta_8D,45.74,45.83,65.71,66.67,5,8
+Stationary9_MatchedWidth_Jam_vs_Soft,ArmJointDelta_8D,0.0,0.0,18.18,22.22,5,4
+Stationary24_incl_Jam,FullArm+GripElec_13D,53.44,54.17,49.65,50.0,5,6
+Stationary9_MatchedWidth_Jam_vs_Soft,FullArm+GripElec_13D,32.5,33.33,41.56,44.44,3,3

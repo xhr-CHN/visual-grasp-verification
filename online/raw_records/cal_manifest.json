@@ -1,0 +1,78 @@
+{
+  "calibrated_at": "2026-12-29 19:51:30",
+  "protocol": "Prop4_radius_scaled_empty_anchor",
+  "active_rule": "tau_rad",
+  "n_empty_anchors": 5,
+  "ref_b1_empty_mean": -0.17092190811506738,
+  "ref_b1_empty_radius": 0.2918013394547729,
+  "cutoff_w6": 0.11065637256579484,
+  "mean_empty_new": 0.014551066561692878,
+  "std_empty_new": 0.0066353658406393965,
+  "mean_radius_new": 0.5189644963828897,
+  "std_radius_new": 0.012179006051003827,
+  "rho_r": 0.5622761123132461,
+  "cutoff_w6_rad": 0.11065637256579484,
+  "cutoff_w6_shift": 0.18547297467676027,
+  "frames": [
+    {
+      "k": 1,
+      "image": "cal_empty_1.jpg",
+      "features": "cal_empty_1.npz",
+      "sha256": "d7434eb1e1a5c919781493eed715667fd4909e2c3081ac8a89c84375fa08f32c",
+      "gripper": 4,
+      "w6_raw": 0.020849313515053147,
+      "w6md_raw": 0.16553687329088074,
+      "grip_raw": -0.5914618165221253,
+      "r_w6": 0.5177076644255131,
+      "latency_ms": 1992.7
+    },
+    {
+      "k": 2,
+      "image": "cal_empty_2.jpg",
+      "features": "cal_empty_2.npz",
+      "sha256": "c5182e66c6820c81b8df941075bed710b99a4231a73ab251b23eaa7ad8c09e62",
+      "gripper": 4,
+      "w6_raw": 0.01812881763961638,
+      "w6md_raw": 0.17394932960084508,
+      "grip_raw": -0.5914618165221253,
+      "r_w6": 0.49830461025483314,
+      "latency_ms": 278.7
+    },
+    {
+      "k": 3,
+      "image": "cal_empty_3.jpg",
+      "features": "cal_empty_3.npz",
+      "sha256": "e1743200a8942abbc02111dd68bbb3a0ac6b73f55ea92b0d1d2971fb042a88df",
+      "gripper": 4,
+      "w6_raw": 0.0046322535069915904,
+      "w6md_raw": 0.1705678703194307,
+      "grip_raw": -0.5914618165221253,
+      "r_w6": 0.5257955351738448,
+      "latency_ms": 292.8
+    },
+    {
+      "k": 4,
+      "image": "cal_empty_4.jpg",
+      "features": "cal_empty_4.npz",
+      "sha256": "4221ae8a77392d5c0d2b9595c89bacf19bf0f05d71c8df9ce8f533df34202b71",
+      "gripper": 4,
+      "w6_raw": 0.01812636862151179,
+      "w6md_raw": 0.1759823475321572,
+      "grip_raw": -0.5914618165221253,
+      "r_w6": 0.5279990265671946,
+      "latency_ms": 337.7
+    },
+    {
+      "k": 5,
+      "image": "cal_empty_5.jpg",
+      "features": "cal_empty_5.npz",
+      "sha256": "4307a03d1d4d822ecb81a360061c0694e2d4a579c10c26644e04220340eae692",
+      "gripper": 4,
+      "w6_raw": 0.011018579525291478,
+      "w6md_raw": 0.16950235782273265,
+      "grip_raw": -0.5914618165221253,
+      "r_w6": 0.5250156454930633,
+      "latency_ms": 319.7
+    }
+  ]
+}

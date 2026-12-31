@@ -1,0 +1,4399 @@
+{
+  "timestamp": "20261230_205034",
+  "initial_snapshot": {
+    "ts": 1790334300.1519568,
+    "angles": [
+      -6.5,
+      -25.48,
+      13.97,
+      -1.31,
+      27.15,
+      -4.65
+    ],
+    "gripper": 89,
+    "servos": {
+      "1": {
+        "pos": 2122,
+        "load_pct": 0.0,
+        "volt_v": 7.3,
+        "temp_c": 32,
+        "cur_ma": 0.0
+      },
+      "2": {
+        "pos": 1758,
+        "load_pct": 1.6,
+        "volt_v": 7.2,
+        "temp_c": 32,
+        "cur_ma": 0.0
+      },
+      "3": {
+        "pos": 2207,
+        "load_pct": 4.0,
+        "volt_v": 7.2,
+        "temp_c": 30,
+        "cur_ma": 6.5
+      },
+      "4": {
+        "pos": 2063,
+        "load_pct": 5.5,
+        "volt_v": 6.4,
+        "temp_c": 36,
+        "cur_ma": 0.0
+      },
+      "5": {
+        "pos": 2357,
+        "load_pct": -19.7,
+        "volt_v": 6.5,
+        "temp_c": 40,
+        "cur_ma": 0.0
+      },
+      "6": {
+        "pos": 2101,
+        "load_pct": -4.1,
+        "volt_v": 7.2,
+        "temp_c": 29,
+        "cur_ma": 0.0
+      },
+      "7": {
+        "pos": 1973,
+        "load_pct": -60.0,
+        "volt_v": 6.0,
+        "temp_c": 49,
+        "cur_ma": 0.0
+      }
+    }
+  },
+  "trials": [
+    {
+      "condition": "empty_free",
+      "rep": 1,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334311.9496846,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 30,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.3,
+            "temp_c": 38,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 6.9,
+            "temp_c": 42,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.6,
+            "temp_c": 30,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1973,
+            "load_pct": -60.0,
+            "volt_v": 6.4,
+            "temp_c": 53,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334315.2496963,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 4,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.3,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 31,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.2,
+            "temp_c": 38,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 7.0,
+            "temp_c": 42,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.8,
+            "temp_c": 30,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1357,
+            "load_pct": 25.6,
+            "volt_v": 6.7,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.8,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "empty_free",
+      "rep": 2,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334320.6909866,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 31,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.1,
+            "temp_c": 39,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 6.9,
+            "temp_c": 43,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.6,
+            "temp_c": 30,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1972,
+            "load_pct": -60.8,
+            "volt_v": 6.4,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334324.009874,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 4,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.3,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 31,
+            "cur_ma": 13.0
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.5,
+            "temp_c": 39,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 7.0,
+            "temp_c": 43,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.4,
+            "temp_c": 30,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1357,
+            "load_pct": 25.6,
+            "volt_v": 6.5,
+            "temp_c": 55,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "empty_free",
+      "rep": 3,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334329.8229427,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 31,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 6.4,
+            "temp_c": 39,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 7.0,
+            "temp_c": 44,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.8,
+            "temp_c": 31,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1972,
+            "load_pct": -60.8,
+            "volt_v": 6.8,
+            "temp_c": 55,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334333.1300578,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 4,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 31,
+            "cur_ma": 13.0
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.3,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 7.0,
+            "temp_c": 45,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.2,
+            "temp_c": 31,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1357,
+            "load_pct": 25.6,
+            "volt_v": 6.5,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.8,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "empty_free",
+      "rep": 4,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334339.026945,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 31,
+            "cur_ma": 13.0
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.6,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 6.9,
+            "temp_c": 45,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.6,
+            "temp_c": 31,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1972,
+            "load_pct": -60.8,
+            "volt_v": 6.4,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334342.3302312,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 4,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.3,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 31,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.2,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 6.5,
+            "temp_c": 45,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.7,
+            "temp_c": 31,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1357,
+            "load_pct": 25.6,
+            "volt_v": 6.4,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.7,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.7,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "empty_free",
+      "rep": 5,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334348.099371,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 31,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.2,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 6.6,
+            "temp_c": 46,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.6,
+            "temp_c": 31,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1972,
+            "load_pct": -60.8,
+            "volt_v": 6.4,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334351.4103959,
+        "angles": [
+          -6.5,
+          -25.48,
+          13.97,
+          -1.23,
+          28.21,
+          -4.74
+        ],
+        "gripper": 4,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1758,
+            "load_pct": 1.6,
+            "volt_v": 7.3,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 31,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.4,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 6.6,
+            "temp_c": 46,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.6,
+            "volt_v": 7.7,
+            "temp_c": 31,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1357,
+            "load_pct": 25.6,
+            "volt_v": 6.6,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.7,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 4,
+          "pos": null,
+          "load_pct": 25.6,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "empty_jam",
+      "rep": 1,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334579.3191147,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -1.23,
+          28.21,
+          -5.62
+        ],
+        "gripper": 86,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 34,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 5.4,
+            "volt_v": 7.4,
+            "temp_c": 46,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 6.4,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2112,
+            "load_pct": 0.8,
+            "volt_v": 7.7,
+            "temp_c": 34,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1947,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 47,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334582.635048,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.52,
+          28.21,
+          -5.71
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 34,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.1,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.0,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2053,
+            "load_pct": 3.0,
+            "volt_v": 7.1,
+            "temp_c": 46,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2369,
+            "load_pct": -16.9,
+            "volt_v": 6.3,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2113,
+            "load_pct": 4.1,
+            "volt_v": 7.6,
+            "temp_c": 34,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1423,
+            "load_pct": 77.6,
+            "volt_v": 6.3,
+            "temp_c": 47,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 13,
+          "pos": null,
+          "load_pct": 79.2,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 13,
+          "pos": null,
+          "load_pct": 79.2,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 13,
+          "pos": null,
+          "load_pct": 78.4,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 13,
+          "pos": null,
+          "load_pct": 78.4,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "empty_jam",
+      "rep": 2,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334592.401373,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.43,
+          28.3,
+          -5.27
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2053,
+            "load_pct": -2.8,
+            "volt_v": 7.2,
+            "temp_c": 44,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2370,
+            "load_pct": -16.9,
+            "volt_v": 6.8,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2108,
+            "load_pct": 4.0,
+            "volt_v": 7.7,
+            "temp_c": 34,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1973,
+            "load_pct": -60.0,
+            "volt_v": 6.6,
+            "temp_c": 52,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334595.7153103,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.52,
+          28.38,
+          -5.27
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.1,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2054,
+            "load_pct": -4.0,
+            "volt_v": 7.2,
+            "temp_c": 44,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -16.9,
+            "volt_v": 6.3,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2108,
+            "load_pct": 4.1,
+            "volt_v": 7.7,
+            "temp_c": 34,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1425,
+            "load_pct": 80.0,
+            "volt_v": 6.5,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 14,
+          "pos": null,
+          "load_pct": 81.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 13,
+          "pos": null,
+          "load_pct": 80.8,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 13,
+          "pos": null,
+          "load_pct": 80.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 13,
+          "pos": null,
+          "load_pct": 80.0,
+          "volt_v": 6.2,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "empty_jam",
+      "rep": 3,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334601.46196,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.7,
+          28.38,
+          -5.27
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2056,
+            "load_pct": -3.5,
+            "volt_v": 7.1,
+            "temp_c": 43,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -16.9,
+            "volt_v": 6.8,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2108,
+            "load_pct": 4.1,
+            "volt_v": 7.4,
+            "temp_c": 34,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1972,
+            "load_pct": -60.8,
+            "volt_v": 6.1,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334604.7754946,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.7,
+          28.38,
+          -5.27
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2056,
+            "load_pct": -3.5,
+            "volt_v": 7.0,
+            "temp_c": 43,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -16.9,
+            "volt_v": 6.8,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2108,
+            "load_pct": 4.1,
+            "volt_v": 7.6,
+            "temp_c": 34,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1419,
+            "load_pct": 75.2,
+            "volt_v": 6.7,
+            "temp_c": 58,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 13,
+          "pos": null,
+          "load_pct": 76.0,
+          "volt_v": 6.7,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 13,
+          "pos": null,
+          "load_pct": 75.2,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 13,
+          "pos": null,
+          "load_pct": 75.2,
+          "volt_v": 6.7,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 13,
+          "pos": null,
+          "load_pct": 75.2,
+          "volt_v": 6.7,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "empty_jam",
+      "rep": 4,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334610.0714617,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.7,
+          28.38,
+          -5.27
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2056,
+            "load_pct": -3.5,
+            "volt_v": 7.3,
+            "temp_c": 42,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -16.9,
+            "volt_v": 6.9,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2108,
+            "load_pct": 4.1,
+            "volt_v": 7.8,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1972,
+            "load_pct": -60.8,
+            "volt_v": 6.4,
+            "temp_c": 60,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334613.3757446,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.7,
+          28.38,
+          -5.27
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 35,
+            "cur_ma": 6.5
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2056,
+            "load_pct": -3.5,
+            "volt_v": 7.0,
+            "temp_c": 42,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -16.9,
+            "volt_v": 6.5,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2108,
+            "load_pct": 4.1,
+            "volt_v": 7.6,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1420,
+            "load_pct": 76.0,
+            "volt_v": 6.4,
+            "temp_c": 61,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 13,
+          "pos": null,
+          "load_pct": 76.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 13,
+          "pos": null,
+          "load_pct": 76.0,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 13,
+          "pos": null,
+          "load_pct": 76.0,
+          "volt_v": 6.2,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 13,
+          "pos": null,
+          "load_pct": 76.0,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "empty_jam",
+      "rep": 5,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334620.421642,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.7,
+          28.38,
+          -5.27
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2056,
+            "load_pct": -3.5,
+            "volt_v": 7.1,
+            "temp_c": 42,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -16.9,
+            "volt_v": 6.8,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2108,
+            "load_pct": 4.1,
+            "volt_v": 7.5,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1972,
+            "load_pct": -60.8,
+            "volt_v": 6.3,
+            "temp_c": 64,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334623.7358894,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.7,
+          28.38,
+          -5.27
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 36,
+            "cur_ma": 6.5
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2056,
+            "load_pct": -3.5,
+            "volt_v": 7.2,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -16.9,
+            "volt_v": 6.9,
+            "temp_c": 54,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2108,
+            "load_pct": 4.1,
+            "volt_v": 7.6,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1423,
+            "load_pct": 78.4,
+            "volt_v": 6.3,
+            "temp_c": 64,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 13,
+          "pos": null,
+          "load_pct": 79.2,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 13,
+          "pos": null,
+          "load_pct": 79.2,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 13,
+          "pos": null,
+          "load_pct": 79.2,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 13,
+          "pos": null,
+          "load_pct": 79.2,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_heavy",
+      "rep": 1,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334661.4649105,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.7,
+          28.38,
+          -5.18
+        ],
+        "gripper": 86,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2056,
+            "load_pct": -3.5,
+            "volt_v": 7.4,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -16.9,
+            "volt_v": 7.0,
+            "temp_c": 55,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": 4.1,
+            "volt_v": 7.9,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1947,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 69,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334664.7767093,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -1.14,
+          28.38,
+          -4.65
+        ],
+        "gripper": 34,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.1,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.1,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2061,
+            "load_pct": -3.5,
+            "volt_v": 7.2,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -16.9,
+            "volt_v": 6.8,
+            "temp_c": 55,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2101,
+            "load_pct": 3.2,
+            "volt_v": 7.5,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1571,
+            "load_pct": 100.0,
+            "volt_v": 6.3,
+            "temp_c": 68,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.2,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_heavy",
+      "rep": 2,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334679.4631736,
+        "angles": [
+          -6.59,
+          -25.57,
+          13.97,
+          -1.31,
+          28.47,
+          -4.65
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2123,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 32,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2063,
+            "load_pct": 5.3,
+            "volt_v": 7.1,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2372,
+            "load_pct": -16.9,
+            "volt_v": 7.0,
+            "temp_c": 55,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2101,
+            "load_pct": -3.6,
+            "volt_v": 7.6,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1973,
+            "load_pct": -30.4,
+            "volt_v": 6.8,
+            "temp_c": 68,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334682.7770805,
+        "angles": [
+          -6.59,
+          -25.57,
+          13.97,
+          -1.05,
+          28.47,
+          -4.74
+        ],
+        "gripper": 34,
+        "servos": {
+          "1": {
+            "pos": 2123,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.1,
+            "temp_c": 32,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.1,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2060,
+            "load_pct": 4.9,
+            "volt_v": 7.2,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2372,
+            "load_pct": -16.9,
+            "volt_v": 6.8,
+            "temp_c": 55,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2102,
+            "load_pct": -3.5,
+            "volt_v": 7.5,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1572,
+            "load_pct": 100.0,
+            "volt_v": 6.3,
+            "temp_c": 68,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_heavy",
+      "rep": 3,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334696.4121144,
+        "angles": [
+          -6.59,
+          -25.57,
+          13.97,
+          -0.96,
+          28.65,
+          -4.83
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2123,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2059,
+            "load_pct": 4.9,
+            "volt_v": 7.3,
+            "temp_c": 42,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2374,
+            "load_pct": -15.3,
+            "volt_v": 6.6,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2103,
+            "load_pct": -3.5,
+            "volt_v": 7.5,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1973,
+            "load_pct": -30.4,
+            "volt_v": 6.7,
+            "temp_c": 69,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334699.717427,
+        "angles": [
+          -6.59,
+          -25.57,
+          13.97,
+          -0.87,
+          28.65,
+          -4.83
+        ],
+        "gripper": 34,
+        "servos": {
+          "1": {
+            "pos": 2123,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.1,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.1,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2058,
+            "load_pct": 4.9,
+            "volt_v": 7.3,
+            "temp_c": 43,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2374,
+            "load_pct": -14.7,
+            "volt_v": 6.7,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2103,
+            "load_pct": -3.5,
+            "volt_v": 7.4,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1574,
+            "load_pct": 100.0,
+            "volt_v": 6.3,
+            "temp_c": 69,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_heavy",
+      "rep": 4,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334714.2352655,
+        "angles": [
+          -6.59,
+          -25.57,
+          13.97,
+          -0.87,
+          28.65,
+          -5.0
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2123,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2058,
+            "load_pct": 4.9,
+            "volt_v": 6.6,
+            "temp_c": 43,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2374,
+            "load_pct": -11.7,
+            "volt_v": 7.1,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2105,
+            "load_pct": -3.5,
+            "volt_v": 7.6,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1973,
+            "load_pct": -30.4,
+            "volt_v": 6.5,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334717.5378056,
+        "angles": [
+          -6.59,
+          -25.57,
+          13.97,
+          -0.87,
+          28.65,
+          -5.0
+        ],
+        "gripper": 33,
+        "servos": {
+          "1": {
+            "pos": 2123,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.1,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2058,
+            "load_pct": 4.9,
+            "volt_v": 7.0,
+            "temp_c": 43,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2374,
+            "load_pct": -11.1,
+            "volt_v": 6.6,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2105,
+            "load_pct": -3.5,
+            "volt_v": 7.0,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1570,
+            "load_pct": 100.0,
+            "volt_v": 6.3,
+            "temp_c": 69,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 34,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_heavy",
+      "rep": 5,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334740.7534485,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -0.43,
+          28.65,
+          -5.0
+        ],
+        "gripper": 39,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": -0.0,
+            "volt_v": 7.5,
+            "temp_c": 36,
+            "cur_ma": 6.5
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2053,
+            "load_pct": 1.7,
+            "volt_v": 7.4,
+            "temp_c": 44,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2374,
+            "load_pct": -6.7,
+            "volt_v": 6.5,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2105,
+            "load_pct": -3.5,
+            "volt_v": 7.8,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1613,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 67,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334744.0583408,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.43,
+          27.68,
+          -5.0
+        ],
+        "gripper": 33,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 36,
+            "cur_ma": 6.5
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.1,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2053,
+            "load_pct": -0.3,
+            "volt_v": 7.1,
+            "temp_c": 44,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2363,
+            "load_pct": -11.0,
+            "volt_v": 6.4,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2105,
+            "load_pct": -3.5,
+            "volt_v": 7.5,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1567,
+            "load_pct": 100.0,
+            "volt_v": 6.3,
+            "temp_c": 67,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 33,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 33,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 33,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 33,
+          "pos": null,
+          "load_pct": 100.0,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_light",
+      "rep": 1,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334769.643578,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.79,
+          28.12,
+          -5.09
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2057,
+            "load_pct": -3.2,
+            "volt_v": 7.3,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 7.0,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2106,
+            "load_pct": -3.5,
+            "volt_v": 7.6,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1973,
+            "load_pct": -30.4,
+            "volt_v": 6.7,
+            "temp_c": 69,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334772.9589164,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -0.79,
+          28.12,
+          -5.09
+        ],
+        "gripper": 8,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2057,
+            "load_pct": -3.2,
+            "volt_v": 7.1,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 6.9,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2106,
+            "load_pct": -3.5,
+            "volt_v": 7.7,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1383,
+            "load_pct": 46.4,
+            "volt_v": 6.3,
+            "temp_c": 69,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 8,
+          "pos": null,
+          "load_pct": 47.2,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 8,
+          "pos": null,
+          "load_pct": 47.2,
+          "volt_v": 6.1,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 8,
+          "pos": null,
+          "load_pct": 46.4,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 8,
+          "pos": null,
+          "load_pct": 46.4,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_light",
+      "rep": 2,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334778.6743503,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -0.79,
+          28.12,
+          -5.09
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2057,
+            "load_pct": -3.2,
+            "volt_v": 7.1,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 6.9,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2106,
+            "load_pct": -3.5,
+            "volt_v": 7.8,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1973,
+            "load_pct": -60.0,
+            "volt_v": 6.8,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334781.9791672,
+        "angles": [
+          -6.59,
+          -25.57,
+          13.97,
+          -1.14,
+          28.12,
+          -5.09
+        ],
+        "gripper": 7,
+        "servos": {
+          "1": {
+            "pos": 2123,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 13.0
+          },
+          "4": {
+            "pos": 2061,
+            "load_pct": -3.2,
+            "volt_v": 7.3,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 7.0,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2106,
+            "load_pct": -3.5,
+            "volt_v": 7.7,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1382,
+            "load_pct": 45.6,
+            "volt_v": 6.9,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 8,
+          "pos": null,
+          "load_pct": 46.4,
+          "volt_v": 6.9,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 8,
+          "pos": null,
+          "load_pct": 46.4,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 8,
+          "pos": null,
+          "load_pct": 46.4,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 7,
+          "pos": null,
+          "load_pct": 45.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_light",
+      "rep": 3,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334790.4056423,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.79,
+          28.12,
+          -5.09
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.5,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2057,
+            "load_pct": -3.2,
+            "volt_v": 7.4,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 6.8,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2106,
+            "load_pct": -3.5,
+            "volt_v": 7.6,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1426,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334793.71933,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.79,
+          28.12,
+          -5.09
+        ],
+        "gripper": 7,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2057,
+            "load_pct": -3.2,
+            "volt_v": 7.2,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 6.8,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2106,
+            "load_pct": -3.5,
+            "volt_v": 7.7,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1381,
+            "load_pct": 44.8,
+            "volt_v": 6.8,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 7,
+          "pos": null,
+          "load_pct": 44.8,
+          "volt_v": 6.8,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 7,
+          "pos": null,
+          "load_pct": 44.8,
+          "volt_v": 6.7,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 7,
+          "pos": null,
+          "load_pct": 44.8,
+          "volt_v": 6.8,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 7,
+          "pos": null,
+          "load_pct": 44.8,
+          "volt_v": 6.8,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_light",
+      "rep": 4,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334799.7653122,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.79,
+          28.12,
+          -5.09
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2057,
+            "load_pct": -3.2,
+            "volt_v": 7.2,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 6.3,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2106,
+            "load_pct": -3.5,
+            "volt_v": 7.7,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1973,
+            "load_pct": -60.0,
+            "volt_v": 6.5,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334803.0795476,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.79,
+          28.12,
+          -5.09
+        ],
+        "gripper": 7,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.5,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2057,
+            "load_pct": -3.2,
+            "volt_v": 7.4,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 6.5,
+            "temp_c": 56,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2106,
+            "load_pct": -3.5,
+            "volt_v": 7.8,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1405,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 71,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 7,
+          "pos": null,
+          "load_pct": 45.6,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 7,
+          "pos": null,
+          "load_pct": 45.6,
+          "volt_v": 6.4,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 7,
+          "pos": null,
+          "load_pct": 45.6,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 7,
+          "pos": null,
+          "load_pct": 45.6,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_rigid_light",
+      "rep": 5,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334815.126779,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -1.4,
+          28.12,
+          -5.18
+        ],
+        "gripper": 11,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2064,
+            "load_pct": -1.9,
+            "volt_v": 7.4,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 6.9,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.8,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1410,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 69,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334818.4398456,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -1.4,
+          28.12,
+          -5.18
+        ],
+        "gripper": 7,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2064,
+            "load_pct": -0.6,
+            "volt_v": 7.2,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 6.8,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.7,
+            "temp_c": 35,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1381,
+            "load_pct": 44.8,
+            "volt_v": 6.4,
+            "temp_c": 69,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 7,
+          "pos": null,
+          "load_pct": 44.8,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 7,
+          "pos": null,
+          "load_pct": 44.8,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 7,
+          "pos": null,
+          "load_pct": 44.8,
+          "volt_v": 6.5,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 7,
+          "pos": null,
+          "load_pct": 44.8,
+          "volt_v": 6.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_soft_light",
+      "rep": 1,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334838.7053638,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -1.23,
+          28.12,
+          -5.18
+        ],
+        "gripper": 86,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 13.0
+          },
+          "4": {
+            "pos": 2062,
+            "load_pct": 4.6,
+            "volt_v": 7.6,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 7.0,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.8,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1952,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 71,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334844.540396,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -0.96,
+          28.12,
+          -5.18
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 13.0
+          },
+          "4": {
+            "pos": 2059,
+            "load_pct": 4.6,
+            "volt_v": 6.8,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 6.4,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.6,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1420,
+            "load_pct": 76.0,
+            "volt_v": 6.4,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.2,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.2,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 4.68,
+          "g": 13,
+          "pos": null,
+          "load_pct": 76.0,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_soft_light",
+      "rep": 2,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334851.6370587,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -0.96,
+          28.12,
+          -5.18
+        ],
+        "gripper": 86,
+        "servos": {
+          "1": {
+            "pos": 2122,
+            "load_pct": 0.0,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2059,
+            "load_pct": 4.6,
+            "volt_v": 6.8,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2368,
+            "load_pct": -15.2,
+            "volt_v": 7.0,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.3,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1952,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 71,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334861.8607435,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.52,
+          28.38,
+          -5.18
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2054,
+            "load_pct": 2.5,
+            "volt_v": 7.2,
+            "temp_c": 42,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -15.2,
+            "volt_v": 6.8,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.6,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1420,
+            "load_pct": 76.0,
+            "volt_v": 6.7,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 4.68,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 8.971,
+          "g": 13,
+          "pos": null,
+          "load_pct": 76.0,
+          "volt_v": 6.6,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_soft_light",
+      "rep": 3,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334870.177306,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.52,
+          28.38,
+          -5.18
+        ],
+        "gripper": 86,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 13.0
+          },
+          "4": {
+            "pos": 2054,
+            "load_pct": -0.9,
+            "volt_v": 7.4,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -15.2,
+            "volt_v": 6.7,
+            "temp_c": 46,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.7,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1952,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 71,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334880.4011233,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.61,
+          28.38,
+          -5.18
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.1,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2055,
+            "load_pct": -3.9,
+            "volt_v": 7.2,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -15.2,
+            "volt_v": 6.9,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.6,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1420,
+            "load_pct": 76.0,
+            "volt_v": 6.3,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.2,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 4.68,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 8.972,
+          "g": 13,
+          "pos": null,
+          "load_pct": 76.0,
+          "volt_v": 6.2,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_soft_light",
+      "rep": 4,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334887.9092016,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.7,
+          28.38,
+          -5.18
+        ],
+        "gripper": 86,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.5,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 13.0
+          },
+          "4": {
+            "pos": 2056,
+            "load_pct": -3.7,
+            "volt_v": 7.2,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -15.2,
+            "volt_v": 6.8,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.8,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1953,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 71,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334898.141552,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.87,
+          28.38,
+          -5.18
+        ],
+        "gripper": 13,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.3,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2058,
+            "load_pct": -3.7,
+            "volt_v": 7.3,
+            "temp_c": 40,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -15.2,
+            "volt_v": 6.8,
+            "temp_c": 57,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.6,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1420,
+            "load_pct": 76.0,
+            "volt_v": 6.4,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.2,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 4.68,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.2,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 8.972,
+          "g": 13,
+          "pos": null,
+          "load_pct": 76.0,
+          "volt_v": 6.1,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    },
+    {
+      "condition": "hold_soft_light",
+      "rep": 5,
+      "frame_path": null,
+      "ok": true,
+      "pre": {
+        "ts": 1790334903.5993557,
+        "angles": [
+          -6.41,
+          -25.57,
+          13.97,
+          -0.87,
+          28.38,
+          -5.18
+        ],
+        "gripper": 89,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.2,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.4,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2058,
+            "load_pct": -3.7,
+            "volt_v": 7.5,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -15.2,
+            "volt_v": 6.7,
+            "temp_c": 58,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2107,
+            "load_pct": -3.5,
+            "volt_v": 7.8,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1953,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 71,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "post": {
+        "ts": 1790334913.8218093,
+        "angles": [
+          -6.5,
+          -25.57,
+          13.97,
+          -1.31,
+          28.38,
+          -5.18
+        ],
+        "gripper": 86,
+        "servos": {
+          "1": {
+            "pos": 2121,
+            "load_pct": -0.8,
+            "volt_v": 7.4,
+            "temp_c": 37,
+            "cur_ma": 0.0
+          },
+          "2": {
+            "pos": 1757,
+            "load_pct": 0.8,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 0.0
+          },
+          "3": {
+            "pos": 2207,
+            "load_pct": 4.0,
+            "volt_v": 7.3,
+            "temp_c": 33,
+            "cur_ma": 6.5
+          },
+          "4": {
+            "pos": 2063,
+            "load_pct": -2.8,
+            "volt_v": 7.4,
+            "temp_c": 41,
+            "cur_ma": 0.0
+          },
+          "5": {
+            "pos": 2371,
+            "load_pct": -15.2,
+            "volt_v": 6.5,
+            "temp_c": 58,
+            "cur_ma": 0.0
+          },
+          "6": {
+            "pos": 2115,
+            "load_pct": 2.0,
+            "volt_v": 7.8,
+            "temp_c": 36,
+            "cur_ma": 0.0
+          },
+          "7": {
+            "pos": 1953,
+            "load_pct": 0.0,
+            "volt_v": 7.3,
+            "temp_c": 70,
+            "cur_ma": 0.0
+          }
+        }
+      },
+      "trace": [
+        {
+          "t": 1.68,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 1.84,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.0,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 2.16,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 4.68,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        },
+        {
+          "t": 8.971,
+          "g": 86,
+          "pos": null,
+          "load_pct": 0.0,
+          "volt_v": 7.3,
+          "temp_c": null,
+          "cur_ma": 0.0
+        }
+      ]
+    }
+  ]
+}
